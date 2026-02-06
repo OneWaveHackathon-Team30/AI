@@ -1,0 +1,34 @@
+# Working tech blog URLs
+
+# Stripe
+https://stripe.com/blog/online-migrations
+https://stripe.com/blog/rate-limiters
+https://stripe.com/blog/idempotency
+
+# Cloudflare
+https://blog.cloudflare.com/how-cloudflare-runs-prometheus-at-scale/
+https://blog.cloudflare.com/building-resilient-payment-systems/
+
+# AWS
+https://aws.amazon.com/blogs/architecture/field-notes-scaling-to-more-than-100-million-participants-for-aws-virtual-events/
+https://aws.amazon.com/blogs/compute/operating-lambda-performance-optimization-part-1/
+
+# GitHub
+https://github.blog/engineering/how-we-ship-code-faster-and-better-at-github/
+
+# Netflix
+https://netflixtechblog.com/distributed-tracing-at-netflix-e56f410e4f7
+https://netflixtechblog.com/cache-warming-agility-for-a-stateful-service-2d3b1da82642
+
+# Uber
+https://www.uber.com/blog/microservice-architecture/
+https://eng.uber.com/real-time-push-platform/
+
+# More AWS
+https://aws.amazon.com/blogs/architecture/exponential-backoff-and-jitter/
+https://aws.amazon.com/blogs/architecture/caching-challenges-and-strategies/
+
+# More Stripe
+https://stripe.com/blog/api-versioning
+https://stripe.com/blog/payment-api-design
+
